@@ -107,7 +107,7 @@ Follow these step-by-step instructions to set up the project locally:
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/crm-inventory.git
+git clone https://github.com/emonhossen99/crm-inventory
 cd crm-inventory
 ```
 
@@ -137,8 +137,8 @@ DB_PASSWORD=
 MAIL_MAILER=smtp
 MAIL_HOST=sandbox.smtp.mailtrap.io
 MAIL_PORT=2525
-MAIL_USERNAME=your_mailtrap_username
-MAIL_PASSWORD=your_mailtrap_password
+MAIL_USERNAME=e67160a599242e
+MAIL_PASSWORD=bf808067ea5eb4
 MAIL_ENCRYPTION=tls
 ```
 *(Note: Create an empty database named `crm_inventory_db` in MySQL/phpMyAdmin before migrating).*
